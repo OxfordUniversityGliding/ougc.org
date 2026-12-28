@@ -1,4 +1,7 @@
 # Final glide PDFs should all follow this filename convention: final-glide-<issue>.pdf, eg. final-glide-1.pdf
+- issue: 43
+  month: December
+  year: 2026
 
 - issue: 42
   month: December

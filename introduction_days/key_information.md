@@ -16,8 +16,7 @@ redirect_from:
       All folks new to OUGC must sign up for an ‘introduction day’ or ‘intro day’ in Michaelmas 2026 for short to be considered for membership. We also run 'trial flights' in Trinity 2027 for those who want to experience the thrill of flying without wishing to become members.
     </p>
     <p>
-      <strong>Introduction days are extremely popular and we sell out each term.
-      We are running Intro Days in Michaelmas Term 2026. Join our mailing list to get notifications of ticket purchase.</strong>
+      <strong>Introduction days are extremely popular and we sell out each term. Intro Days for Michaelmas Term 2026 have concluded. Join our mailing list to get notifications of ticket purchase for Friday Evening flying in Trinity Term 2027.</strong>
     </p>
 
 <div class="home-button-wrapper">
@@ -31,13 +30,13 @@ redirect_from:
     </ol>
   </main>
 
-
+<!-- 
 **SAVE THE DATES: October 18, 24; Nov 1, 7, 15, 21.**  
 
 **Freshers' Briefing Evening**
 9 Oct 2026, 8pm
 Simpkins Lee Seminar Room, Beecroft, Dept of Physics, OX1 3PU
-Join us to learn more about the club and chat to our members!
+Join us to learn more about the club and chat to our members! -->
 
 <img src="/assets/images/join_chart_2026.png" alt="team">
 
